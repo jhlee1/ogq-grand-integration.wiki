@@ -1,3 +1,5 @@
+https://github.com/jhlee1/what-should-i-eat-telegram-bot
+
 # 인증관련
 - 로그인 후 받은 토큰을 헤더에 추가하면됩니다.
 ex) `Authorization: Bearer asdfasdadas`
