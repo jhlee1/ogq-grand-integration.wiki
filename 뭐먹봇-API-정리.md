@@ -4,33 +4,13 @@ https://github.com/jhlee1/what-should-i-eat-telegram-bot
 - 로그인 후 받은 토큰을 헤더에 추가하면됩니다.
 ex) `Authorization: Bearer asdfasdadas`
 
-## 회원가입
-- Request:
-
-```
-POST /auth/signup
-
-{
-	"email" : "joolee@ogqcorp.com",
-	"password": "password"	
-}
-```
-
-- Response:
-```
-{
-  "message" : "텔레그램에서 인증하세요"
-}
-```
-
 ## 로그인
 - Request:
 
 ```
 POST /auth/login
 {
-	"email" : "joolee@ogqcorp.com",
-	"password": "password"
+  "googleAccessToken" : "qwer"
 }
 ```
 
